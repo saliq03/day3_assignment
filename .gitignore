@@ -1,0 +1,85 @@
+### Java Core and Compiled Files ###
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+ 
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Keep the wrapper jar so others can build easily
+!.mvn/wrapper/maven-wrapper.jar
+ 
+### Spring Boot ###
+.sts4-cache/
+.springBeans
+*.properties.local
+*.yml.local
+.env
+.env.local
+ 
+### Eclipse / STS (Spring Tool Suite) ###
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+.settings/
+.loadpath
+.recommenders
+.project
+.classpath
+.factorypath
+.springBeans
+.sts4-cache/
+*.launch
+ 
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+ 
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+cmake-build-*/
+ 
+### VS Code ###
+.vscode/
+ 
+### Operating System Noise ###
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# Linux
+*~
+.nfs*
